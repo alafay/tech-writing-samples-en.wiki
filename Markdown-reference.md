@@ -83,6 +83,6 @@ Check out  the github-flavored markdown [reference guide](https://github.github.
   
 # Pictures
 
-![teapot](https://images.unsplash.com/photo-1615205597144-5c7c885291d2?ixlib=rb-1.2.1&ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=200&q=80)  
-_Royalty-free sample image_  
+![sand dune](https://github.com/alafay/tech-writing-samples-en/blob/main/sample_pic_by_alafay.JPG)  
+_Sample image_  
  
